@@ -338,7 +338,8 @@ scanner-documentos/
 ├── assets/                       # imagens de teste
 ├── requirements.txt
 ├── README.md
-└── .gitignore
+├── .gitignore
+└── Relatorio.pdf                 # relatório e documentação do projeto
 ```
 
 - **`nucleo/`** não importa o Tkinter: pode ser usado e testado pelo terminal. A interface só o _usa_, nunca o contrário.
